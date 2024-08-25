@@ -8,7 +8,7 @@
 
 If you have a Boardcom WiFi card and want to use macOS Sonoma or newer, the system must be patched after installation.
 
-### Prerequisites
+## Prerequisites
 You need OpenCore Legacy Patcher for this. Download the latest version [here](https://github.com/dortania/OpenCore-Legacy-Patcher/releases) (download OpenCore-Patcher.pkg).
 
 > [!IMPORTANT]
